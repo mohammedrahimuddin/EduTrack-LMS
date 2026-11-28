@@ -661,3 +661,30 @@ Additional validation is necessary before any real-world educational deployment.
 **Backend:** FastAPI
 **Dashboard:** Streamlit
 **Programming Language:** Python 3.11
+## Week 6 – Core Model and Experimentation
+
+Completed hyperparameter experimentation and model evaluation using MLflow.
+
+**Experiments conducted:**
+- RF_Config_1: 100 estimators, max depth 5.
+- RF_Config_2: 300 estimators, max depth 8.
+
+**Best configuration:** RF_Config_2
+
+**Validation Results:**
+- Accuracy: 70.50%
+- Precision: 19.15%
+- Recall: 30.00%
+- F1-score: 23.38%
+
+**Independent Test Results:**
+- Accuracy: 52.00%
+- Precision: 80.00%
+- Recall: 26.67%
+- F1-score: 40.00%
+
+**Experiment Tracking:** MLflow 3.18.0
+
+**Detailed Report:** [Experiment Report](docs/experiment_report.md)
+
+**Experiment Comparison:** `artifacts/experiment_comparison.json`

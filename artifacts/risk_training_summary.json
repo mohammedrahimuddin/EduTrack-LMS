@@ -1,6 +1,9 @@
 {
   "model": "RandomForestClassifier",
-  "training_records": 1000,
+  "selection_metric": "validation_f1_score",
+  "best_configuration": "RF_Config_2",
+  "training_records": 800,
+  "validation_records": 200,
   "independent_test_records": 50,
   "features": [
     "lessons_completed",
@@ -9,47 +12,68 @@
     "streak_days"
   ],
   "target": "label_at_risk",
-  "metrics": {
-    "accuracy": 0.46,
-    "precision": 0.6364,
-    "recall": 0.2333,
-    "f1_score": 0.3415,
-    "test_cases": 50,
+  "best_parameters": {
+    "n_estimators": 300,
+    "max_depth": 8,
+    "min_samples_leaf": 3,
+    "class_weight": "balanced"
+  },
+  "validation_metrics": {
+    "accuracy": 0.705,
+    "precision": 0.1915,
+    "recall": 0.3,
+    "f1_score": 0.2338,
     "confusion_matrix": [
       [
-        16,
-        4
+        132,
+        38
       ],
       [
-        23,
-        7
+        21,
+        9
+      ]
+    ]
+  },
+  "final_test_metrics": {
+    "accuracy": 0.52,
+    "precision": 0.8,
+    "recall": 0.2667,
+    "f1_score": 0.4,
+    "confusion_matrix": [
+      [
+        18,
+        2
+      ],
+      [
+        22,
+        8
       ]
     ]
   },
   "classification_report": {
     "Not At Risk": {
-      "precision": 0.41025641025641024,
-      "recall": 0.8,
-      "f1-score": 0.5423728813559322,
+      "precision": 0.45,
+      "recall": 0.9,
+      "f1-score": 0.6,
       "support": 20.0
     },
     "At Risk": {
-      "precision": 0.6363636363636364,
-      "recall": 0.23333333333333334,
-      "f1-score": 0.34146341463414637,
+      "precision": 0.8,
+      "recall": 0.26666666666666666,
+      "f1-score": 0.4,
       "support": 30.0
     },
-    "accuracy": 0.46,
+    "accuracy": 0.52,
     "macro avg": {
-      "precision": 0.5233100233100233,
-      "recall": 0.5166666666666667,
-      "f1-score": 0.44191814799503926,
+      "precision": 0.625,
+      "recall": 0.5833333333333334,
+      "f1-score": 0.5,
       "support": 50.0
     },
     "weighted avg": {
-      "precision": 0.5459207459207459,
-      "recall": 0.46,
-      "f1-score": 0.42182720132286067,
+      "precision": 0.66,
+      "recall": 0.52,
+      "f1-score": 0.48,
       "support": 50.0
     }
   }

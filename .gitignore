@@ -21,3 +21,9 @@ reports/*.csv
 # Old recommendation model artifacts
 artifacts/training_summary.json
 artifacts/metrics.json
+# MLflow experiment tracking files
+mlflow.db
+mlruns/
+
+# Local training backup
+src/train_backup.py
