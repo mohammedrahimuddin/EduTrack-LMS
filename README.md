@@ -1,4 +1,4 @@
-﻿# EduTrack LMS â€” AI-Powered Student At-Risk Prediction System
+# EduTrack LMS — AI-Powered Student At-Risk Prediction System
 
 ## 1. Project Overview
 
@@ -109,57 +109,57 @@ The learning dataset is prepared separately for further analysis and future lear
 
 ```text
 EduTrack_LMS/
-â”‚
-â”œâ”€â”€ app/
-â”‚   â””â”€â”€ streamlit_app.py
-â”‚
-â”œâ”€â”€ artifacts/
-â”‚   â”œâ”€â”€ risk_model.joblib
-â”‚   â”œâ”€â”€ risk_metrics.json
-â”‚   â””â”€â”€ risk_training_summary.json
-â”‚
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ raw/
-â”‚   â”‚   â”œâ”€â”€ aiml_student_performance.csv
-â”‚   â”‚   â”œâ”€â”€ aiml_content_engagement.csv
-â”‚   â”‚   â””â”€â”€ aiml_edtech_tests.json
-â”‚   â”‚
-â”‚   â””â”€â”€ processed/
-â”‚       â”œâ”€â”€ learning_dataset.csv
-â”‚       â”œâ”€â”€ risk_dataset.csv
-â”‚       â”œâ”€â”€ risk_test_dataset.csv
-â”‚       â””â”€â”€ data_summary.json
-â”‚
-â”œâ”€â”€ docs/
-â”‚   â”œâ”€â”€ literature_review.md
-â”‚   â”œâ”€â”€ architecture.md
-â”‚   â”œâ”€â”€ data_pipeline.md
-â”‚   â”œâ”€â”€ evaluation_metrics.md
-â”‚   â”œâ”€â”€ data_dictionary.md
-â”‚   â”œâ”€â”€ model_card.md
-â”‚   â””â”€â”€ ab_test_plan.md
-â”‚
-â”œâ”€â”€ reports/
-â”‚   â””â”€â”€ charts/
-â”‚
-â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ eda.py
-â”‚   â””â”€â”€ retrain.py
-â”‚
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ api.py
-â”‚   â”œâ”€â”€ config.py
-â”‚   â”œâ”€â”€ data_loader.py
-â”‚   â”œâ”€â”€ train.py
-â”‚   â””â”€â”€ __init__.py
-â”‚
-â”œâ”€â”€ tests/
-â”‚   â””â”€â”€ test_risk_model.py
-â”‚
-â”œâ”€â”€ .gitignore
-â”œâ”€â”€ pytest.ini
-â”œâ”€â”€ requirements.txt
-â””â”€â”€ README.md
+│
+├── app/
+│   └── streamlit_app.py
+│
+├── artifacts/
+│   ├── risk_model.joblib
+│   ├── risk_metrics.json
+│   └── risk_training_summary.json
+│
+├── data/
+│   ├── raw/
+│   │   ├── aiml_student_performance.csv
+│   │   ├── aiml_content_engagement.csv
+│   │   └── aiml_edtech_tests.json
+│   │
+│   └── processed/
+│       ├── learning_dataset.csv
+│       ├── risk_dataset.csv
+│       ├── risk_test_dataset.csv
+│       └── data_summary.json
+│
+├── docs/
+│   ├── literature_review.md
+│   ├── architecture.md
+│   ├── data_pipeline.md
+│   ├── evaluation_metrics.md
+│   ├── data_dictionary.md
+│   ├── model_card.md
+│   └── ab_test_plan.md
+│
+├── reports/
+│   └── charts/
+│
+├── scripts/
+│   ├── eda.py
+│   └── retrain.py
+│
+├── src/
+│   ├── api.py
+│   ├── config.py
+│   ├── data_loader.py
+│   ├── train.py
+│   └── __init__.py
+│
+├── tests/
+│   └── test_risk_model.py
+│
+├── .gitignore
+├── pytest.ini
+├── requirements.txt
+└── README.md
 ```
 
 *Note: The tree represents the main project files and expected generated artifacts. Generated files may not exist until the relevant pipeline or training command has been executed.*
@@ -661,7 +661,7 @@ Additional validation is necessary before any real-world educational deployment.
 **Backend:** FastAPI
 **Dashboard:** Streamlit
 **Programming Language:** Python 3.11
-## Week 6 – Core Model and Experimentation
+## Week 6 � Core Model and Experimentation
 
 Completed hyperparameter experimentation and model evaluation using MLflow.
 
@@ -688,3 +688,33 @@ Completed hyperparameter experimentation and model evaluation using MLflow.
 **Detailed Report:** [Experiment Report](docs/experiment_report.md)
 
 **Experiment Comparison:** `artifacts/experiment_comparison.json`
+
+## Week 9 � Integration and Testing
+
+### Completed Work
+- Integrated the trained Random Forest model with FastAPI.
+- Implemented model caching using `lru_cache`.
+- Added API integration tests using Pytest and FastAPI TestClient.
+- Performed load testing with 50 concurrent requests using aiohttp.
+- Documented API latency, throughput, and performance improvements.
+
+### Testing Results
+- Total automated tests: 6
+- Passed: 6
+- Failed: 0
+- Concurrent load-test requests: 50
+- Successful requests: 50
+- Failed requests: 0
+
+### Performance Optimization
+
+| Metric | Before | After |
+|---|---:|---:|
+| Average Latency | 11971.09 ms | 5296.81 ms |
+| P95 Latency | 13506.12 ms | 6135.34 ms |
+| Throughput | 3.68 req/sec | 8.07 req/sec |
+
+Average latency improved by approximately 55.8% after implementing model caching.
+
+Detailed results: `docs/integration_testing_report.md`
+

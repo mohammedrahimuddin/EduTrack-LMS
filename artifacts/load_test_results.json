@@ -1,0 +1,13 @@
+{
+  "total_requests": 50,
+  "concurrent_requests": 50,
+  "successful_requests": 50,
+  "failed_requests": 0,
+  "total_duration_seconds": 6.1939,
+  "average_latency_ms": 5296.81,
+  "median_latency_ms": 5244.48,
+  "p95_latency_ms": 6135.34,
+  "min_latency_ms": 4224.03,
+  "max_latency_ms": 6143.93,
+  "throughput_requests_per_second": 8.07
+}
